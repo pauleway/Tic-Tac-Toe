@@ -8,7 +8,7 @@ def main():
     PeekAheadAIPlayer("O")
   ] 
   
-  print(game.welcome, end="")
+  print(game.welcome)
   game.print_board()
   while True:
     for player in players:

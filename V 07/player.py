@@ -3,10 +3,10 @@ import random
 from copy import deepcopy 
 
 class Player:
-  def __init__(self, mark ):
+  def __init__(self, mark ): 
     self.mark = mark
 
-  def get_move(self, game):
+  def get_move(self, game): 
     while True:
       try: 
         row, col = input().split(',')
